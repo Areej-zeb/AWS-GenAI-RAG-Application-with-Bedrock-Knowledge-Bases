@@ -1,0 +1,832 @@
+[
+  {
+    "question_number": 1,
+    "question": "What is Amazon Bedrock and what are its key features?",
+    "response": {
+      "success": true,
+      "answer": "Amazon Bedrock is a fully managed service that makes base models from Amazon and third-party model providers accessible through an API. \n\nIts key features include:\n- **Text playground**: A hands-on text generation application in the AWS Management Console.\n- **Image playground**: A hands-on image generation application in the console.\n- **Chat playground**: A hands-on conversation generation application in the console.\n- **Examples library**: Example use cases to load.\n- **Amazon Bedrock API**: Explore with the AWS CLI, or use the API to access the base models.\n- **Embeddings**: Use the API to generate embeddings from the Titan Embeddings G1 - Text model.\n- **Provisioned Throughput**: Purchase throughput to run inference on models at discounted rates.",
+      "citations": [
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf",
+          "type": "S3"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "content": "vii Amazon Bedrock User Guide Access the Amazon Bedrock models What is Amazon Bedrock? Amazon Bedrock is a fully managed service that makes base models from Amazon and third-party model providers accessible through an API. Topics Access the Amazon Bedrock models (p. 1) Features of Amazon Bedrock (p. 1) Supported models in Amazon Bedrock (p. 2) Supported Regions (p. 3) Amazon Bedrock pricing (p. 3) Access the Amazon Bedrock models Important You must request access to a model before you can use it. If you try to use the model (with the API or console) before you have requested access to it, you receive an error message. For more information, see Model access (p. 7). Features of Amazon Bedrock With Amazon Bedrock, you can explore the following capabilities: Text playground - A hands-on text generation application in the AWS Management Console. Image playground - A hands-on image generation application in the console. Chat playground - A hands-on conversation generation application in the console. Examples library - Example use cases to load. Amazon Bedrock API - Explore with the AWS CLI, or use the API to access the base models. Embeddings - Use the API to generate embeddings from the Titan Embeddings G1 - Text model. Provisioned Throughput - Purchase throughput to run inference on models at discounted rates.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9617955684661865
+        },
+        {
+          "content": "How Amazon Bedrock works",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.945091187953949
+        },
+        {
+          "content": "How Amazon Bedrock works\n</> Accessing multiple FMs FMs is not easy and newer versions </> Customizing multiple FMs FMs is not easy and newer versions Data privacy FMs is not easy and security to execute tasks </> Getting FMs to execute tasks data sources Connecting to to execute tasks data sources infrastructure Difficult to manage infrastructure Accessing Customizing Data privacy Getting FMs Connecting to Difficult multiple FMs FMs is not easy and security to execute tasks data sources to manage and newer infrastructure versions Amazon Bedrock THE EASIEST WAY TO BUILD AND SCALE GENERATIVE AI APPLICATION WITH FMS How Amazon Bedrock works Amazon Bedrock Choose Use as is or Send Receive Build generative Al a FM customize prompt response applications using FMs Use the playground Fine-tune FMs as Use Bedrock API to Receive model through a serverless to experiment with needed; Bedrock will send your prompts to response in your API service FMs and select automatically deploy the model application the one that suits the FM for inference your needs\nBenefits\tBenefits\t\nChoice of leading foundation models\tChoice of leading foundation models\nEasy model customization\nFully managed agents to execute tasks\nNative support for RAG\nSecurity and compliance\naws\t© 2023, Amazon Web Services, Inc. or its affiliates. All rights reserved. © 2024, Amazon Web Services, Inc. or its affiliates.\t10",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9216451048851013
+        },
+        {
+          "content": "Features of Amazon Bedrock\nAmazon Bedrock API - Explore with the AWS CLI, or use the API to access the base models. Embeddings - Use the API to generate embeddings from the Titan Embeddings G1 - Text model. Provisioned Throughput - Purchase throughput to run inference on models at discounted rates. Note Note Provisioned throughput is currently available for the following models.\nModel name\tModel ID for provisioned throughput\nTitan Text G1 - Express 8K\t[amazon.titan-text-express-v1:0:8k](amazon.titan-text-express-v1:0:8k)\nTitan Embeddings G1 - Text\t[amazon.titan-embed-text-v1:2:8k](amazon.titan-embed-text-v1:2:8k)\nAnthropic Claude V2 18K\t[anthropic.claude-v2:0:18k](anthropic.claude-v2:0:18k)\nAnthropic Claude V2 100K\t[anthropic.claude-v2:0:100k](anthropic.claude-v2:0:100k)\nAnthropic Claude Instant V1 100K\t[anthropic.claude-instant-v1:2:100K](anthropic.claude-instant-v1:2:100K)",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.8926342725753784
+        },
+        {
+          "content": "The Amazon Bedrock service is the central component within the Amazon Bedrock service account (indicated by the dashed green boundary), processing requests from the API endpoint. 3. The Amazon Bedrock service connects to the Training orchestration component, which manages the model fine-tuning process. 4. The Amazon Bedrock service connects downward to access monitoring and security services including AWS CloudTrail, AWS Identity and Access Management, and Amazon CloudWatch. 5. The entire architecture is contained within the Amazon Bedrock service account, which is AWS-owned and operated. 6. Based on the following context, the architecture coordinates with a separate model deployment account and integrates with S3 buckets for storing both base models and fine-tuned models. 7. SageMaker (referenced as \"SageM\" in the following context) appears to be involved in the training orchestration process. </relationships> <description> This technical diagram illustrates the model fine-tuning architecture overview for Amazon Bedrock, a managed AI service by AWS. The diagram uses a layered approach to show how components interact within the service infrastructure. **Key Architectural Components:** The architecture is bounded by the Amazon Bedrock service account, indicated by a dashed green border with an AWS flag icon. This represents the AWS-owned and operated infrastructure. **Main Components:** 1. **API Endpoint (Purple Icon)**: This is the entry point for all incoming network traffic.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.8911431431770325
+        }
+      ],
+      "num_chunks": 5
+    }
+  },
+  {
+    "question_number": 2,
+    "question": "What is Retrieval-Augmented Generation (RAG) and how does it work with Bedrock?",
+    "response": {
+      "success": true,
+      "answer": "Retrieval-Augmented Generation (RAG) is a technique that combines the use of private data with Large Language Models (LLMs) to generate responses. In Amazon Bedrock, RAG operates through the following steps:\n\n1. **User Query**: The process begins with a user query.\n2. **Generating Embeddings**: The user query is processed by an Embedding Model to convert the text into numerical vector representations (embeddings).\n3. **Retrieve Similar Documents**: The generated embeddings are used to search and retrieve semantically similar documents from a Vector Database (Vector DB).\n4. **Augment User Query with Retrieved Documents**: The retrieved documents are combined with the original user query to create an augmented prompt.\n5. **Respond to User**: A Text Model processes the augmented prompt to generate a response, which is then delivered back to the user.\n\nThis workflow is automated by the knowledge base service in Amazon Bedrock, which also handles pre-processing data by splitting documents into manageable chunks, converting them to vectors, and writing them to a vector index.",
+      "citations": [
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "content": "<analysis> <image_type> Data Flow and Process Flow Diagram </image_type> <title> RAG (Retrieval-Augmented Generation) Runtime Operation Flow in Amazon Bedrock </title> <caption> This diagram illustrates the step-by-step process of how Retrieval-Augmented Generation (RAG) operates at runtime to process user queries and generate augmented responses using an Embedding Model, Vector Database, and Text Model. </caption> <extraction> 1. \"User Query\" - Starting point, displayed in a rounded rectangle box 2. \"Embedding Model\" - Icon depicting a neural network/brain-like structure with interconnected nodes and circuits, positioned at the top left 3. \"Generating Embeddings\" - Process step in a rounded rectangle box 4. \"Vector DB\" - Cylindrical database icon labeled \"Vector DB\" positioned at the top center 5. \"Retrieve similar documents\" - Process step in a rounded rectangle box 6. \"Text Model\" - Icon depicting a neural network/brain-like structure with interconnected nodes and circuits, positioned at the top right 7. \"Augment User Query with retrieved documents\" - Process step in a rounded rectangle box 8. \"Respond to User\" - Final output step in a rounded rectangle box 9. Directional arrows connecting all components showing the flow sequence 10.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9814155697822571
+        },
+        {
+          "content": "```xml <analysis> <image_type> Data Flow and Process Flow Diagram / Infographic </image_type> <title> Retrieval-Augmented Generation (RAG) Question Answering Architecture with Amazon Bedrock </title> <caption> A three-stage process flow diagram showing how user questions are processed through a knowledge base and foundation models to generate answers using retrieval-augmented generation technology.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.960179328918457
+        },
+        {
+          "content": "The Text Model has a bidirectional relationship with the \"Augment User Query with retrieved documents\" step 10. \"Augment User Query with retrieved documents\" produces the final output that flows to \"Respond to User\" 11. \"Respond to User\" is the terminal step where the augmented response is delivered back to the user </relationships> <description> This is a comprehensive data flow diagram that visualizes the runtime operation of a Retrieval-Augmented Generation (RAG) system within Amazon Bedrock. The diagram demonstrates a linear, sequential workflow consisting of five main processing steps, supported by three key computational components. The process begins with a \"User Query\" input, which serves as the trigger for the entire workflow. This query then progresses through five distinct stages: **Stage 1 - Generating Embeddings:** The user query is processed by an Embedding Model to convert text into numerical vector representations (embeddings). The Embedding Model is represented by a teal-colored neural network icon showing interconnected nodes and circuits. **Stage 2 - Retrieve Similar Documents:** The generated embeddings are used to search and retrieve semantically similar documents from a Vector Database (Vector DB), which is depicted as a cylindrical database icon. The Vector DB serves as the central repository storing pre-computed embeddings of knowledge base documents. **Stage 3 - Augment User Query with Retrieved Documents:** The retrieved documents are combined with the original user query to create an augmented prompt.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9147465229034424
+        },
+        {
+          "content": "For more information, see Deploying an agent: versioning and aliases (p. 124). 5. Set up your application to make API calls to your agent alias. Topics Building a knowledge base (p. 100) Building an agent (p. 112) Test your agent (p. 121) 99 Amazon Bedrock User Guide Building a knowledge base Deploying an agent: versioning and aliases (p. 124) Using the API (p. 125) How Bedrock Agent works with IAM (p. 126) Building a knowledge base Note Knowledge base is in limited preview release. To request access, contact your AWS account manager. With Amazon Bedrock, you can enable a Retrieval-Augmented Generation (RAG) workflow by using knowledge bases to build contextual applications by using the reasoning capabilities of LLMs. RAG is a popular technique that combines the use of private data with Large Language Models (LLMs). The combination of Amazon Bedrock with knowledge bases enables a faster time to market by automating the RAG solution and reducing the build time for your agent. Adding a knowledge base also increases cost-effectiveness by removing the need to continually train your model to be able to leverage your private data. RAG starts with an initial step to retrieve relevant documents from a data store (most commonly a vector index) based on the user's query.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.903461217880249
+        },
+        {
+          "content": "RAG starts with an initial step to retrieve relevant documents from a data store (most commonly a vector index) based on the user's query. It then employs a language model to generate a response by considering both the retrieved documents and the original query. The following steps in the setup and implementation of RAG are automated for you by the knowledge base service. Pre-processing data To enable effective retrieval from private data, a common practice is to first split the documents into manageable chunks. The following step is to convert the chunks to vectors and then to write them to a vector index while maintaining a mapping to the original document, in order to generate the embeddings. The following image illustrates pre-processing of data for the vector database.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9032636284828186
+        }
+      ],
+      "num_chunks": 5
+    }
+  },
+  {
+    "question_number": 3,
+    "question": "What are the security best practices for implementing generative AI on AWS?",
+    "response": {
+      "success": true,
+      "answer": "The security best practices for implementing generative AI on AWS, as derived from the context documents, include:\n\n1. **Anonymization and Data Protection**: Ensure that logs do not capture sensitive information inadvertently. Use anonymization techniques when necessary. Secure caching by encrypting cached data and enforcing strict expiration policies to prevent unauthorized access.\n\n2. **Input Validation and Sanitization**: Implement robust input validation to limit the size of inputs and sanitize potentially harmful or excessive inputs before they reach the model. This helps mitigate risks such as context window overflow.\n\n3. **Continuous Monitoring and Evaluation**: Deploy endpoint monitoring solutions to detect unauthorized use of shadow generative AI. Regularly review the accuracy of AI systems and maintain ongoing compliance with safety and security parameters.\n\n4. **Threat Modelling**: Conduct threat modelling early in the system design phase to identify security requirements and understand the unique attack surface of generative AI applications.\n\n5. **Access Controls and Authentication**: Implement fundamental access controls to protect development environments, training data, and model artifacts through appropriate authentication mechanisms. Use role-based access controls to limit access based on team member responsibilities.\n\n6. **Secure Credential Management**: Ensure secure credential management and encrypted storage of sensitive artifacts to prevent unauthorized access.\n\n7. **Use of Security Tools**: Adopt solutions such as Amazon Bedrock Guardrails with injection filters to provide protection against common prompt attack vectors. Integrate development environments with AWS Security Hub to support organizational security observability needs.\n\n8. **Regular Testing and Exercises**: Perform regular testing, including days and tabletop exercises, to validate remediation prescribed by playbooks.\n\n9. **Security Governance**: Establish clear security policies, standards, and guidelines along with defined roles and responsibilities related to AI workloads. Validate that policies are clearly defined for the use of commercial or open-source models.\n\n10. **Compliance and Assurance**: Ensure that the use of AI for DevOps is enterprise-ready with security in mind. AWS prioritizes security, and all customers benefit from AWS's secure infrastructure and new offerings.",
+      "citations": [
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/navigating-security-landscape-genai.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/navigating-security-landscape-genai.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/gen-ai-lifecycle-operational-excellence.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf",
+          "type": "S3"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "content": "Make sure that logs do not inadvertently capture sensitive information. Use anonymization techniques when necessary. Secure caching. Encrypt cached data and enforce strict expiration policies to help prevent unauthorized access to sensitive cached information. Isolate sensitive data from AI models 14 Navigating the security landscape of generative AI AWS Whitepaper Conclusion The deployment of LLMs and generative AI systems requires an agile security approach to make sure that adopting generative AI is a business accelerant. For CISOs, addressing these risks requires a multi-layered approach to security, emphasizing robust input validation, continuous monitoring, modular system architecture, and enhanced data safeguarding techniques. By implementing these strategies, organizations can capitalize on the transformative potential of AI technologies while helping customers keep sensitive data secure, mitigate adversarial risks, and address regulatory compliance requirements. About the authors Matthew Schwartz is a Principal Security Engineer at Amazon specializing in generative AI security and risk management. With over 20 years of experience, he helps organizations implement strategic security frameworks that enable AI integration while maintaining compliance standards, leveraging his deep expertise in cloud computing and digital transformation to protect critical assets in an increasingly Al-driven landscape. Mac Stevens is a Senior Solutions Architect with the AWS Public Sector Team. With a background as a security leader, he brings extensive experience in addressing emerging risks. Mac specializes in generative AI security, focusing on helping customers incorporate AI technologies while maintaining robust security measures.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/navigating-security-landscape-genai.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9657514691352844
+        },
+        {
+          "content": "[and that remain consistent over time](https://aws.amazon.com/blogs/architecture/detecting-data-drift-using-amazon-sagemaker/)  The Output vulnerability relates to interacting with the system over a long period of time, which can allow critical information to be inferred about the inputs and properties of your model, often called data leakage. For generative AI, validate that its output is sanitized and not consumed directly to mitigate cross-site vulnerabilities and remote execution. These are just a few of the vulnerabilities that you need to consider for your workloads. While not every AI system exposes these vulnerabilities, be vigilant apply specific workload. [about risks that to your](https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/mlsec-11.html)  Perform regular testing, Days, and table top exercises to validate remediation prescribed [Game](https://aws.amazon.com/gameday/)  by playbooks. Security governance Establish security policies, standards, and guidelines along with roles and responsibilities related to AI workloads. Validate that policies are clearly defined for use of commercial or open-source models hosted internally and externally. Similarly, for commercial generative AI model usage, consider the risks from your organization's sensitive data leakage to the commercial model's platform (see Data protection capability). Understand the assets, security risks, and compliance requirements associated with AI that apply to your industry or organization to help you prioritize your security efforts.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9652392864227295
+        },
+        {
+          "content": "Organizations should invest in security lakes and AI monitoring dashboards to track violations of corporate AI policies. This includes monitoring active models, costs, prompt inputs and outputs, and the enforcement of security guardrails. Endpoint monitoring solutions should be deployed to detect unauthorized use of shadow generative AI, providing a better compliance and security posture. 9 Navigating the security landscape of generative AI AWS Whitepaper Continual evaluation and best practices Given the non-deterministic nature of generative AI technologies, implementing a strategy for continual evaluation is crucial. Regularly review the accuracy of your AI systems and maintain ongoing compliance with the established safety and security parameters outlined in your initial assessments. Organizations should also follow best practices for prompt engineering such as those detailed in this workshop. 10 Navigating the security landscape of generative AI AWS Whitepaper Threats and mitigations In this section, we discuss the main threats we encountered and mitigation strategies. Context window overflow LLMs process a limited amount of information within a fixed context window. Exceeding this limit can cause the model to forget earlier instructions, which adversaries can exploit by flooding the model with excessive or malicious content. This can result in unpredictable system behavior, data leaks, and unauthorized actions. Mitigation strategies: Input management. Limit the size of the input going into the model. Prioritize essential information and sanitize potentially harmful or excessive inputs before they reach the model. Real-time monitoring.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/navigating-security-landscape-genai.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9524832963943481
+        },
+        {
+          "content": "During system design, threat modelling provides the foundation for all subsequent security decisions. Conducting threat modelling early identifies security requirements before they become costly to implement. This helps teams understand the unique attack surface of generative AI applications across input processing, reasoning, and output generation. This analysis directly informs the implementation of basic guardrails. Adopting solutions such as [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)  Guardrails with injection filters can help provide immediate protection against common [prompt](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-prompt-attack.html)  attack vectors while remaining lightweight enough for experimental environments. Fundamental access controls can protect development environments, training data, and model artifacts through appropriate authentication mechanisms. They also help you securely store sensitive data and credentials. Development environments should implement role-based access controls that limit access to training datasets, model configurations, and experimental outputs based on team member responsibilities. Secure credential management and encrypted storage of sensitive artifacts can prevent unauthorized access while maintaining the collaborative nature essential for effective development work. Finally, development environments should be integrated with a Hub to support organizational security observability needs. [AWS Security CSPM](https://docs.aws.amazon.com/securityhub/latest/userguide/what-are-securityhub-services.html)  Supply chain security assessment and basic data validation for training complete the development stage security posture.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/gen-ai-lifecycle-operational-excellence.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9516732096672058
+        },
+        {
+          "content": "This can mean using for [AI](https://aws.amazon.com/de/devops-guru/features/)  analyzing workloads for anomalies code-level performance through or generating [optimize AI](https://aws.amazon.com/de/codeguru)  developer At all times, make sure your use of AI for DevOps is [code based on prompts](https://aws.amazon.com/codewhisperer/features)  [enterprise](https://docs.aws.amazon.com/codewhisperer/latest/userguide/security-scans.html)  ready [with security in mind.](https://docs.aws.amazon.com/codewhisperer/latest/userguide/security-scans.html)  Security perspective: Compliance and assurance of AI systems Security is top priority at AWS, and all customers, regardless of size, benefit from AWS's ongoing investment in our secure infrastructure and new offerings. For customers developing AI AWS workloads, security is an integral part of the overall AWS solution. Generative AI is a key enabler in scaling Foundation Models for realizing business outcomes and there are multiple [ways to create](https://aws.amazon.com/blogs/security/securing-generative-ai-an-introduction-to-the-generative-ai-security-scoping-matrix/)  workload.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9456133842468262
+        }
+      ],
+      "num_chunks": 5
+    }
+  },
+  {
+    "question_number": 4,
+    "question": "Explain the AWS Cloud Adoption Framework for AI. What are the key pillars?",
+    "response": {
+      "success": true,
+      "answer": "The AWS Cloud Adoption Framework for Artificial Intelligence (AI), Machine Learning (ML), and Generative AI is designed to help organizations generate business value from AI and ML by describing a mental model and outlining the AI journey as organizational capabilities mature. The framework structures this journey by identifying foundational capabilities that assist an organization in growing its maturity in AI.\n\nHowever, the specific key pillars of the AWS Cloud Adoption Framework for AI are not detailed in the provided context documents. The documents mention the framework and its purpose but do not list the key pillars explicitly.\n\nTherefore, based on the available documents, I cannot find this information.",
+      "citations": [
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf",
+          "type": "S3"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "content": "The six pillars of the Framework allow you to learn architectural best practices for designing and operating reliable, secure, efficient, cost-effective, and sustainable systems. Using the Tool, available at no charge in the [AWS Well-Architected](https://aws.amazon.com/well-architected-tool/)  [AWS](https://console.aws.amazon.com/wellarchitected)  Console, you can review your workloads against these best practices by answering a [Management](https://console.aws.amazon.com/wellarchitected)  set of questions for each pillar. In the Learning Lens, we focus on how to design, deploy, and architect your machine [Machine](https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/machine-learning-lens.html)  learning workloads in the AWS Cloud. This lens adds to the best practices described in the Well- Architected Framework. For more expert guidance and best practices for your cloud architecture-reference architecture deployments, diagrams, and whitepapers-refer to the Architecture Center. [AWS](https://aws.amazon.com/architecture/)  AWS CAF: The Cloud Adoption Framework 4 AWS Cloud Adoption Framework for Artificial Intelligence, Machine Learning, and Generative AI AWS Whitepaper Artificial Intelligence cloud transformation value chain Artificial Intelligence has evolved from niche technologies into a powerful and broadly available business capability.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9917272329330444
+        },
+        {
+          "content": "Introduction to AWS CAF-AI 3 AWS Cloud Adoption Framework for Artificial Intelligence, Machine Learning, and Generative Al AWS Whitepaper AWS CAF: The Cloud Adoption Framework At AWS over the last 10 years, we have built the Cloud Adoption (AWS CAF) as a [AWS Framework](https://aws.amazon.com/professional-services/CAF/)  cornerstone for our customers' cloud adoption strategy. While evolving this framework, we have kept it largely unbound to specific technologies beyond the cloud to make sure that its insights and mental model can be used by many of our diverse customers. However, Artificial Intelligence is an entirely new breed of technologies that has a large impact on all verticals and most of our customers. We have built CAF-AI to help our customers along their journey of AI adoption accelerated through cloud technology. Are you Well-Architected? The helps you understand the pros and cons of the decisions [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)  you make when building systems in the cloud. The six pillars of the Framework allow you to learn architectural best practices for designing and operating reliable, secure, efficient, cost-effective, and sustainable systems.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9867969751358032
+        },
+        {
+          "content": "iv AWS Cloud Adoption Framework for Artificial Intelligence, Machine Learning, and Generative Al AWS Whitepaper This whitepaper is for historical reference only. Some content might be outdated and some links might not be available. V AWS Cloud Adoption Framework for Artificial Intelligence, Machine Learning, and Generative AI AWS Whitepaper AWS Cloud Adoption Framework for Artificial Intelligence, Machine Learning, and Generative AI Accelerating Your Cloud-Powered AI Transformation Publication date: February 13, 2024 (Document history) In this document, we outline the AWS Cloud Adoption Framework for Artificial Intelligence (AI), Machine Learning (ML), and generative AI, a framework that describes a mental model for organizations that strive to generate business value from Artificial Intelligence. In this framework, we describe the Artificial Intelligence journey that customers go through as their organizational capabilities on AI and ML mature. We structure this journey by carving out foundational capabilities that assist an organization to grow its maturity in AI. Finally, we provide prescriptive guidance by providing an overview of the target state of these foundational capabilities and explaining how to evolve them step by step to generate business value along the way. Introduction to Artificial Intelligence Artificial Intelligence (AI) is a broad field that aims to create or at least imitate intelligent machines capable of performing tasks that traditionally require human intelligence. These tasks can include anything from understanding natural language and visual perception to decision-making and problem-solving.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9755886197090149
+        },
+        {
+          "content": "Lieberg, Sr. Security Consultant, Professional Services Matias Undurraga, Transformation Architect, Modernization Innovation Transformation Tony Santiago, WW Partner Solution Architect, CAF Platform Perspective Lead Dr. Saša Baškarada, Worldwide Leader, AWS Cloud Adoption Framework Neil Mackin, Principal ML Strategist, Machine Learning Solutions Lab Shuja Sohrawardy, Sr. ML Strategist, Generative AI Innovation Center Emily Soward, Data Scientist, Professional Services Margaret Sharp, Technical Program Manager, Engagement Security, Professional Services Ana Echeverri, Sr. Specialist AI Services, World Wide Specialist Organization, CAF-AI Assessment Lead Phil Le-Brun, Director, Enterprise Strategy 49 AWS Cloud Adoption Framework for Artificial Intelligence, Machine Learning, and Generative Al AWS Whitepaper Further reading For additional information, refer to: Cloud Framework (AWS CAF) [AWS Adoption](https://aws.amazon.com/professional-services/CAF/)  Machine of the Well-Architected Framework [Learning Lens AWS](https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/welcome.html)  Well-Architected [AWS](https://aws.amazon.com/architecture/well-architected/)  Architecture [AWS Center](https://aws.amazon.com/architecture/)  AWS Prescriptive Guidance [AWS Whitepapers](https://aws.amazon.com/whitepapers/)  50 AWS Cloud Adoption Framework for Artificial Intelligence",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.960940957069397
+        },
+        {
+          "content": "iii AWS Cloud Adoption Framework for Artificial Intelligence, Machine Learning, and Generative AI AWS Whitepaper",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9511761665344238
+        }
+      ],
+      "num_chunks": 5
+    }
+  },
+  {
+    "question_number": 5,
+    "question": "What is Amazon SageMaker Studio and what are the admin best practices?",
+    "response": {
+      "success": true,
+      "answer": "Amazon SageMaker Studio is a single, web-based visual interface where you can perform all machine learning (ML) development steps, which improves data science team productivity. It provides complete access, control, and visibility into each step required to build, train, and evaluate models.\n\nThe administration best practices for Amazon SageMaker Studio, as discussed in the provided context documents, include:\n- Operating model recommendations\n- Domain management\n- Identity management\n- Permissions management\n- Network management\n- Logging\n- Monitoring\n- Customization\n\nThese best practices are intended for enterprise SageMaker Studio deployment, including multi-tenant deployments, and are aimed at ML platform administrators, ML engineers, and ML architects.",
+      "citations": [
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/sagemaker-studio-admin-best-practices.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/sagemaker-studio-admin-best-practices.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/sagemaker-studio-admin-best-practices.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/sagemaker-studio-admin-best-practices.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/sagemaker-studio-admin-best-practices.pdf",
+          "type": "S3"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "content": "Copyright © 2026 Amazon Web Services, Inc. and/or its affiliates. All rights reserved. SageMaker Studio Administration Best Practices AWS Whitepaper SageMaker Studio Administration Best Practices: AWS Whitepaper Copyright © 2026 Amazon Web Services, Inc. and/or its affiliates. All rights reserved. Amazon's trademarks and trade dress may not be used in connection with any product or service that is not Amazon's, in any manner that is likely to cause confusion among customers, or in any manner that disparages or discredits Amazon. All other trademarks not owned by Amazon are the property of their respective owners, who may or may not be affiliated with, connected to, or sponsored by Amazon. SageMaker Studio Administration Best Practices AWS Whitepaper Table of Contents",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/sagemaker-studio-admin-best-practices.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9984166026115417
+        },
+        {
+          "content": "V SageMaker Studio Administration Best Practices AWS Whitepaper This whitepaper is for historical reference only. Some content might be outdated and some links might not be available. vi SageMaker Studio Administration Best Practices AWS Whitepaper SageMaker Studio Administration Best Practices Publication date: April 25, 2023 (Document revisions) Abstract SageMaker Studio provides a single, web-based visual interface where you can perform [Amazon AI](https://aws.amazon.com/sagemaker/studio/)  all machine learning (ML) development steps, which improves data science team productivity. SageMaker AI Studio gives you complete access, control, and visibility into each step required to build, train, and evaluate models. In this whitepaper, we discuss best practices for subjects including operating model, domain management, identity management, permissions management, network management, logging, monitoring, and customization. The best practices discussed here are intended for enterprise SageMaker AI Studio deployment, including multi-tenant deployments. This document is intended for ML platform administrators, ML engineers, and ML architects. Are you Well-Architected? The Well-Architected helps you understand the pros and cons of the decisions [AWS Framework](https://aws.amazon.com/architecture/well-architected/)  you make when building systems in the cloud.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/sagemaker-studio-admin-best-practices.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9937722086906433
+        },
+        {
+          "content": "67 SageMaker Studio Administration Best Practices AWS Whitepaper Notices Customers are responsible for making their own independent assessment of the information in this document. This document: (a) is for informational purposes only, (b) represents current AWS product offerings and practices, which are subject to change without notice, and (c) does not create any commitments or assurances from AWS and its affiliates, suppliers or licensors. AWS products or services are provided \"as is\" without warranties, representations, or conditions of any kind, whether express or implied. The responsibilities and liabilities of AWS to its customers are controlled by AWS agreements, and this document is not part of, nor does it modify, any agreement between AWS and its customers. © 2022 Amazon Web Services, Inc. or its affiliates. All rights reserved. 68 SageMaker Studio Administration Best Practices AWS Whitepaper AWS Glossary For the latest AWS terminology, see the glossary in the AWS Glossary Reference. [AWS](https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html)  69",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/sagemaker-studio-admin-best-practices.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.980513334274292
+        },
+        {
+          "content": "This centralized approach simplifies user management, as administrators only need to manage group memberships in Active Directory; changes automatically propagate through the IdP to AWS role assignments. **Security Benefits:** This setup follows AWS SageMaker Studio administration best practices by: - Eliminating the need to manage AWS credentials directly - Using temporary security credentials via SAML - Maintaining centralized control through Active Directory group management - Supporting role-based access control (RBAC) across multiple AWS accounts - Enabling audit trails through centralized identity management </description> <data> No quantitative data (numerical values, percentages, or measurements) is present in this diagram. The diagram is qualitative in nature, focusing on relationships, processes, and architectural components rather than numerical metrics. </data> </analysis>",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/sagemaker-studio-admin-best-practices.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9704219698905945
+        },
+        {
+          "content": "Table of Contents\nCopyright © 2026 Amazon Web Services, Inc. and/or its affiliates. All rights reserved. Amazon's trademarks and trade dress may not be used in connection with any product or service that is not Amazon's, in any manner that is likely to cause confusion among customers, or in any manner that disparages or discredits Amazon. All other trademarks not owned by Amazon are the property of their respective owners, who may or may not be affiliated with, connected to, or sponsored by Amazon. SageMaker Studio Administration Best Practices AWS Whitepaper Table of Contents\n\tvi\nAbstract and introduction\ti\nAbstract\t1\nAre you Well-Architected?\t1\nIntroduction\t1\nOperating model\t3\nRecommended account structure\t3\nCentralized model account structure\t4\nDecentralized model account structure\t5\nFederated model account structure\t6\nML platform multitenancy\t7\nDomain management\t9\nMultiple domains and shared spaces\t11\nSet up shared spaces in your domain\t12\nSet up your domain for IAM) federation\t12\nSet up your domain for single sign-on (SSO) federation\t12\nSageMaker AI Studio user profile\t12\nJupyter Server app\t13\nThe Jupyter Kernel Gateway app\t13\nAmazon EFS volume\t14\nBackup and recovery\t14\nAmazon EBS volume\t15\nSecuring access to the pre-signed URL\t15\nSageMaker AI domain quotas and limits\t16\nIdentity management\t18\nUsers, groups, and role\t18\nUser federation\t19",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/sagemaker-studio-admin-best-practices.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9674416184425354
+        }
+      ],
+      "num_chunks": 5
+    }
+  },
+  {
+    "question_number": 6,
+    "question": "What is the current stock price of Amazon (AMZN)?",
+    "response": {
+      "success": true,
+      "answer": "I cannot find this information in the available documents.",
+      "citations": [
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/Put%20your%20data%20to%20work%20and%20unlock%20the%20power%20of%20gen%20AI%20eBook.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/Put%20your%20data%20to%20work%20and%20unlock%20the%20power%20of%20gen%20AI%20eBook.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/Put%20your%20data%20to%20work%20and%20unlock%20the%20power%20of%20gen%20AI%20eBook.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "content": "<analysis> <image_type> Photograph/Stock Image - Business/Professional Context </image_type> <title> Collaborative Team Analysis and Data Visualization Discussion </title> <caption> Two professionals engaged in collaborative analysis, examining data visualizations on a transparent surface with colorful data overlays, representing teamwork in data-driven decision making and business intelligence.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/Put%20your%20data%20to%20work%20and%20unlock%20the%20power%20of%20gen%20AI%20eBook.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9627506136894226
+        },
+        {
+          "content": "<analysis> <image_type> Photograph/Lifestyle Image - This is a real-world photograph showing human interaction and collaboration, rather than a technical diagram, chart, or infographic. It appears to be a stock or illustrative photograph used to represent business collaboration, teamwork, or consultation concepts. </image_type> <title> Business Collaboration and Consultation - Team Discussion with Documentation </title> <caption> Two professionals engaged in a collaborative discussion over documentation, with one pointing to details while reviewing materials, representing business consultation and knowledge sharing in a professional setting.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/Put%20your%20data%20to%20work%20and%20unlock%20the%20power%20of%20gen%20AI%20eBook.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9554755687713623
+        },
+        {
+          "content": "For additional information about these models, see the following links: Anthropic documentation. Studio documentation. [AI21](https://docs.ai21.com/)  Cohere documentation. documentation. [Meta](https://ai.meta.com/llama/get-started)  documentation.  Stability.ai  Supported Regions Amazon Bedrock is available in the following AWS Regions: US East (N. Virginia) US West (Oregon) Asia Pacific (Singapore) Asia Pacific (Tokyo) Europe (Frankfurt) Amazon Bedrock pricing When you sign up for AWS, your AWS account is automatically signed up for all services in AWS, including Amazon Bedrock. However, you are charged only for the services that you use. To see your bill, go to the Billing and Cost Management Dashboard in the AWS Billing and Cost Management console. To learn more about AWS account billing, see the AWS Billing Guide. If you [User](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/billing-what-is.html)  have questions concerning AWS billing and AWS accounts, contact AWS Support. With Amazon Bedrock, you pay to run inference on any of the third-party foundation models. Pricing is based on the volume of input tokens and output tokens, and on whether you have purchased provisioned throughput for the model. For more information, see the Model providers page in the Amazon Bedrock console. For each model, pricing is listed following the model version.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9505798816680908
+        },
+        {
+          "content": "The overall composition and professional quality of the photograph suggest this is stock photography or professional promotional imagery, used to illustrate concepts related to leisure, vacation, relaxation, travel experiences, or potentially customer satisfaction and positive outcomes in service industries (as suggested by its placement alongside PGA TOUR customer story content). The photograph effectively conveys themes of luxury vacation, tropical getaway, leisure time, relaxation, adventure, and experiences—common elements in promoting travel-related services, tourism, and lifestyle brands. </description> <data> No data found - This is a photographic image without quantitative data, charts, graphs, or numerical metrics to extract into CSV format. </data> </analysis>",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/Put%20your%20data%20to%20work%20and%20unlock%20the%20power%20of%20gen%20AI%20eBook.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9463035464286804
+        },
+        {
+          "content": "From the left menu, choose Provisioned Throughput under Deployments. Then select Purchase Provisioned Throughput. The console opens the Purchase Provisioned Throughput page. 3. Under Provisioned Throughput details: 92 Amazon Bedrock User Guide View details of a Provisioned Throughput a. Enter a name for the Provisioned Throughput. b. Select the model category and model for the Provisioned Throughput. Note Provisioned throughput is currently available for the following models. C. (Optional) Under Tags, you can associate one or more tags with this Provisioned Throughput. 4. Under Model units & commitment term: a. Enter the desired number of model units. b. Choose the amount of time for which you want to commit to using the Provisioned Throughput. To opt out of commitment for a custom model, you must set the number of model units to 1 and then select No commitment. With this option, you pay an hourly amount for the allocated throughput until you delete it. Note To see limitations on model units and commitment term, see Provisioned Throughput (p. 90). 5. Under Estimated purchase summary, review the estimated cost. 6. Choose Purchase Provisioned Throughput. 7. Review the note that appears and acknowledge the commitment duration and price by selecting the checkbox. Then choose Confirm purchase.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9424036741256714
+        }
+      ],
+      "num_chunks": 5
+    }
+  },
+  {
+    "question_number": 7,
+    "question": "How do I make chocolate chip cookies from scratch?",
+    "response": {
+      "success": true,
+      "answer": "I cannot find this information in the available documents. The provided documents focus on deploying AWS Inferentia and Trainium for deep learning, optimizing machine learning models, and strategies for using foundation models and generative AI, rather than recipes or cooking instructions.",
+      "citations": [
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/wellarchitected-machine-learning-lens.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/generative-ai-lens.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/wellarchitected-machine-learning-lens.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/Put%20your%20data%20to%20work%20and%20unlock%20the%20power%20of%20gen%20AI%20eBook.pdf",
+          "type": "S3"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "content": "Deploy AWS Inferentia for deep learning inference. Amazon EC2 Inf2 instances offer up to 50% better performance per watt over comparable Amazon EC2 instances. These instances are purpose-built to run deep learning models at scale and assist in meeting sustainability goals when deploying ultra-large models. 4. Leverage AWS Trainium for ML training. Amazon EC2 Trn2 based on custom- [instances](https://aws.amazon.com/machine-learning/trainium/)  designed AWS Trainium chips offer up to 50% cost-to-train savings over comparable instances. When using a Trainium-based instance cluster, total energy consumption for training BERT Large from scratch is approximately 25% lower compared to same-sized clusters of comparable accelerated EC2 instances. 5. Optimize your models for the target hardware. Use the AWS SDK to compile and [Neuron](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/)  optimize your ML models specifically for AWS Inferentia and Trainium chips. This verifies that your models can take full advantage of the hardware's power-efficient design and specialized ML acceleration features. 6. Monitor and measure power efficiency. Use Amazon CloudWatch metrics to track the resource utilization of your ML workloads.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/wellarchitected-machine-learning-lens.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9721475839614868
+        },
+        {
+          "content": "Different workloads may benefit most from batch inference, real- time inference, or a combination of inference profiles. To accommodate model selection, make several options available in the form of a model routing solution, use a model catalog to quickly onboard new models, and architect model availability solutions. Determine which model best aligns with your desired functionalities and performance metrics. During selection, consider factors like modality, size, accuracy, training data, pricing, context window, inference latency, and compatibility within your existing infrastructure. Understand data usage policies by model hosting providers. If you are using SageMaker AI for training or hosting, you should evaluate instance types for model deployment. If RAG will be used, consider the selection and availability requirements for vector databases. In some cases, you may need to train your own model from scratch based on your unique requirements. Pre-training foundations models from scratch are out of scope for this document. Model customization The model customization phase aligns the model with the application's goals. Model customization is a process of taking a pre-trained model and customizing it to fit the particular use case by using techniques like prompt engineering, RAG, agents, fine-tuning, continuous pre-training, model distillation, and human feedback alignment. These are some popular model customization techniques, and you can use some or all of these techniques in the process of developing a generative AI workload.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/generative-ai-lens.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9222680330276489
+        },
+        {
+          "content": "Implementation steps 1. Use Amazon SageMaker AI Neo for model optimization. Amazon SageMaker AI Neo automatically optimizes machine learning models for inference on cloud instances and edge devices. For inference in the cloud, SageMaker AI Neo speeds up inference and saves cost by creating an inference optimized container in SageMaker AI hosting. For inference at the edge, SageMaker AI Neo saves developers months of manual tuning by automatically tuning the model for the selected operating system and processor hardware. Neo optimizes models trained in TensorFlow, PyTorch, MXNet, and other frameworks for deployment on ARM, Intel, and NVIDIA processors. 2. Deploy on Amazon EC2 Inf2 Instances. Amazon EC2 Inf1 instances deliver high-performance ML inference at the lowest cost in the cloud. They deliver up to 2.3-times higher throughput and up to 70% lower cost per inference than comparable current generation GPU-based Amazon EC2 instances. Inf1 instances are built from the ground up to support machine learning inference applications. They feature up to 16 AWS Inferentia chips, high-performance machine learning inference chips designed and built by AWS. Additionally, Inf1 instances include second generation Intel Xeon Scalable processors and up to 100 Gbps networking to deliver high throughput inference. 3. Explore Amazon EC2 Inf2 Instances.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/wellarchitected-machine-learning-lens.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9215942025184631
+        },
+        {
+          "content": "Do you require to build such FMs: 1. From scratch and uniquely tailored to your business? 2. Fine-tune a pre-trained model and capitalize on the abilities it has already learned? 3. Use an existing FM from a supplier without further tuning? the choice between these three essential and the correct choice depends on your business [Having is](https://aws.amazon.com/blogs/machine-learning/announcing-new-tools-for-building-with-generative-ai-on-aws/)  case. Very often unlocking the true value of these large models means contextualizing them with your domain specific data (case 2) and applying them to a wide variety of tasks. This is the case because large and pre-trained models already possess emergent capabilities (for example, reasoning) that are costly to produce from scratch (case 1). Therefore, when using foundation models and generative AI, capitalize on a pre-trained model's ability to adapt and learn from little to no data. For many businesses, this approach means selecting the right foundation model for their business problems and customizing (for example, through instruction tuning and few-shot learning) and fine-tuning them with domain- or customer-specific data. The effectiveness and differentiating capabilities of generative AI and foundation models, just as with other AI systems, will largely rely on your data strategy and data flywheel.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/aws-caf-for-ai.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9188888072967529
+        },
+        {
+          "content": "Explore key steps that support your data strategy-the types of data you will need, data selection, and data preparation. Model builders require a data infrastructure that supports the performance and cost trade-offs they can make for model training and deployment, whereas model consumers will customize responses generated from the models by adding their proprietary data. Assessing the following areas will help shape your data strategy, enabling your organization to achieve its business goals: Data strategy: Know the business outcomes you want to drive, determine the data you need to support those outcomes, and ensure that you are integrating all the needed data sources to support your strategy. Evaluate if you will build your own models from scratch or enhance existing FMs to help ensure your resources are used effectively. Assess whether your data is aggregated or siloed because this will impact its security and governance. Data structure and format: Determine if your data is structured, semi- structured, or unstructured, and evaluate whether it is processed and formatted to support your data strategy. Choose your gen AI models and customization strategies according to your data formats.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/Put%20your%20data%20to%20work%20and%20unlock%20the%20power%20of%20gen%20AI%20eBook.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9107162356376648
+        }
+      ],
+      "num_chunks": 5
+    }
+  },
+  {
+    "question_number": 8,
+    "question": "What is the weather forecast for New York City tomorrow?",
+    "response": {
+      "success": true,
+      "answer": "I cannot find this information in the available documents.",
+      "citations": [
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/generative-ai-lens.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/wellarchitected-machine-learning-lens.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/Put%20your%20data%20to%20work%20and%20unlock%20the%20power%20of%20gen%20AI%20eBook.pdf",
+          "type": "S3"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "content": "Prompt template for Amazon Titan and AI21 Jurassic: {{Text}} In In {{Question}}? Choose from the following: \\n {{Choice 1}}\\ {{Choice 2}}\\ {{Choice 3}}\\n User prompt: San Francisco, officially the City and County of San Francisco, is the commercial, financial, and cultural center of Northern California. The city proper is the fourth most populous city in California, with 808,437 residents, and the 17th most populous city in the United States as of 2022. What is the paragraph above about? Choose from the following: A city A person An event Output: A city (Source of prompt: Wikipedia San Francisco, model used: Amazon Titan Text G1 - Express) [on](https://en.wikipedia.org/wiki/San_Francisco)  Sentiment analysis is a form of classification, where the model chooses the sentiment from a list of choices expressed in the text.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9535536170005798
+        },
+        {
+          "content": "Choose from the following: A city A person An event Output: A city (Source of prompt: Wikipedia San Francisco, model used: Amazon Titan Text G1 - Express) [on](https://en.wikipedia.org/wiki/San_Francisco)  Sentiment analysis is a form of classification, where the model chooses the sentiment from a list of choices expressed in the text. Prompt template for Amazon Titan and AI21 Jurassic: The following is text from a {{Text Type, e.g. \"restaurant review\"}} In {{Input}}\\n User prompt: The following is text from a restaurant review: \"I finally got to check out Alessandro's Brilliant Pizza 58 Amazon Bedrock User Guide Text classification Tell me the sentiment of the {{Text Type}} and it is now one of my favorite and categorize it restaurants in Seattle. as one of the following: \\n The dining room has a beautiful view over {{Sentiment A}} In the Puget Sound {{Sentiment B}} \\n but it was surprisingly not crowed. I ordered the fried {{Sentiment C}}\\ castelvetrano olives, a spicy Neapolitan- style pizza and a gnocchi dish. The olives were absolutely decadent, and the pizza came with a smoked mozzarella, which was delicious. The gnocchi was fresh and wonderful. The waitstaff were attentive, and overall the experience was lovely.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9181460738182068
+        },
+        {
+          "content": "Plan 1 Accept Request (LLM Call) 2 Create Task List Task List 3 Execute Tasks No - Add more tasks Users Request Single Task ReACT Agent ReACT Loop 4 Update State with Results Yes Can Replan respond? (LLM Call) 5 Replan Results Conclusion As we navigate the evolving landscape of generative AI, the agentic paradigm represents a fundamental shift in how we architect intelligent systems. From simple LLM-augmented workflows to fully autonomous agents, these patterns enable us to build solutions that can perceive, reason, and act within their environments with varying degrees of agency. The key insight for practitioners is that agency exists on a spectrum. Our architectural choices should align the level of autonomy with the complexity of the problem at hand. As agentic AI continues to mature, we anticipate these patterns will evolve and new architectures will emerge. The principles of well-architected design (reliability, security, performance efficiency, cost optimization, sustainability, and operational excellence) remain paramount as we build systems that act on our behalf. The future of generative AI is increasingly agentic, and mastering these architectural patterns today prepares us for the autonomous systems of tomorrow. Conclusion 24 Generative AI Lens AWS Well-Architected Framework Scenarios The following section presents scenarios that implement generative AI services in a variety of use cases.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/generative-ai-lens.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9155285954475403
+        },
+        {
+          "content": "Review data requirements: Review the project's ML feasibility and data requirements. Cost and performance optimization: Evaluate the cost of data acquisition, training, inference, and wrong predictions. Evaluate whether bringing in external data sources might improve model performance. Production considerations: Review how to handle ML-generated errors. to production. 9 Machine Learning Lens AWS Well-Architected Framework ML problem framing In this phase, the business problem is framed as a machine learning problem: what is observed and what should be predicted (known as a label or target variable). Determining what to predict and how performance must be optimized is a key step in ML. For example, consider a scenario where a manufacturing company wants to maximize profits. There are several possible approaches including forecasting sales demand for existing product lines to optimize output, forecasting the required input materials and components required to reduce capital locked up in stock, and predicting sales for new products to prioritize new product development. It's necessary to work through framing the ML problems in line with the business challenge. Steps in this phase: Define criteria for a successful outcome of the project. Establish an observable and quantifiable performance metric for the project, such as accuracy. Define the relationship between the technical metric (for example, accuracy) and the business outcome (for example, sales). Assist to verify business stakeholders understand and agree with the defined performance metrics.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/wellarchitected-machine-learning-lens.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9096400737762451
+        },
+        {
+          "content": "</caption> <extraction> Visual Elements: - Two wooden lounge chairs with beige/tan fabric seating - Person on left chair: shirtless individual with hands behind head in relaxed posture, wearing what appears to be pink/coral colored swim shorts - Person on right chair: wearing pink/magenta colored clothing, with a large brown woven straw hat with decorative band - Beach accessories on left chair: yellow and black snorkel gear/diving equipment - Beach accessories visible: blue colored beach bag or towel - Sandy white beach in foreground - Crystal clear turquoise/aquamarine water - Bright blue sky with white fluffy cumulus clouds - Small wooden boat with blue/teal coloring in left background on the water - Overwater structure (water bungalow or platform) visible in right background - Tropical reef or small island structures visible in the distance - Calm, clear water conditions - Daylight, midday lighting with strong sunlight </extraction> <relationships> The two people are positioned side-by-side in lounge chairs facing the ocean, suggesting companionship or shared vacation experience. The recreational equipment (snorkel gear) on the left chair indicates planned water activities. The presence of the boat and overwater structures in the background places this scene in a tropical resort or island destination known for water-based recreation. The clear weather, calm water, and beach setup suggest leisure and vacation context.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/Put%20your%20data%20to%20work%20and%20unlock%20the%20power%20of%20gen%20AI%20eBook.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.8984264731407166
+        }
+      ],
+      "num_chunks": 5
+    }
+  },
+  {
+    "question_number": 9,
+    "question": "Who won the FIFA World Cup in 2024?",
+    "response": {
+      "success": true,
+      "answer": "I cannot find this information in the available documents. The documents provided focus on AWS services, specifically generative AI with Amazon Bedrock, and do not contain any information about the FIFA World Cup or its winners.",
+      "citations": [
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf",
+          "type": "S3"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "content": "aws Generative AI with Amazon Bedrock Workshop Abhi Sodhani Sr. AI/ML Specialist Solutions Architect © 2024, Amazon Web Services, Inc. or its affiliates. Agenda \n   \n    \n     \n     What is Generative Al\n    \n    \n     \n     Amazon Bedrock\n    \n    \n     \n     How to access Bedrock\n    \n    \n     \n     Architecture patterns\n    \n    \n     \n     Handson lab\n    \n   \n    aws © 2024, Amazon Web Services, Inc. or its affiliates. 2 What is Generative AI?  aws © 2024, Amazon Web Services, Inc. or its affiliates. 3 What is generative AI?",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9600103497505188
+        },
+        {
+          "content": "aws © 2024, Amazon Web Services, Inc. or its affiliates. Amazon Bedrock API Single API to build with generative AI  aws © 2024, Amazon Web Services, Inc. or its affiliates. 15 Single API to build with generative AI Bedrock core API: InvokeModel Pass the model ID, type of content, and body of the request Body includes the prompt and execution parameters Returns model response and metadata Handles text-to-text, text-to-image, image-to-image, and more Supports current and future Amazon Titan models, third-party models, and even fine-tuned models",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9433348178863525
+        },
+        {
+          "content": "aws © 2024, Amazon Web Services, Inc. or its affiliates. Bedrock core API: InvokeModel",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9418503642082214
+        },
+        {
+          "content": "aws © 2024, Amazon Web Services, Inc. or its affiliates. Bedrock core API: Streaming responses",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9412989616394043
+        },
+        {
+          "content": "Prompt engineering aws © 2024, Amazon Web Services, Inc. or its affiliates. All rights reserved. Amazon Confidential and Trademark. 11 Prompt engineering, new way of using ML!",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/SummerSchool2024-aws-bedrock.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9365516901016235
+        }
+      ],
+      "num_chunks": 5
+    }
+  },
+  {
+    "question_number": 10,
+    "question": "What is the recipe for Coca-Cola's secret formula?",
+    "response": {
+      "success": true,
+      "answer": "I cannot find this information in the available documents.",
+      "citations": [
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/generative-ai-lens.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        },
+        {
+          "source": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf",
+          "type": "S3"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "content": "To set up a secret for your Pinecone configuration 1. Follow the steps at Create Secrets Manager secret, setting the key as apiKey and the value [an AWS](https://docs.aws.amazon.com/secretsmanager/latest/userguide/create_secret.html)  as the API key to access your Pinecone index. 107 Amazon Bedrock User Guide Create a knowledge base 2. To find your API key, open your and select API Keys. [Pinecone console](https://app.pinecone.io/)  3. After you create the secret, take note of its ARN. Later, when you create your knowledge base, enter the ARN in the Credentials secret ARN field. Create a vector index in Redis Enterprise Cloud Note If you use Redis Enterprise Cloud, you agree to authorize AWS to access the designated third- party source on your behalf in order to provide the Amazon Bedrock service to you. You're responsible for complying with any third-party terms applicable to use and and transfer of data from the third-party service. For detailed documentation on setting up a vector index in Redis Enterprise Cloud, see Integrating Redis Cloud with Bedrock. [Enterprise Amazon](https://docs.redis.com/latest/rc/cloud-integrations/aws-marketplace/aws-bedrock/)  While you set up the vector index, take note of the following information, which you will fill out when you create a knowledge base: The public endpoint URL for your database.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9683657288551331
+        },
+        {
+          "content": "Implement a CI/CD pipeline using AWS CodePipeline, Jenkins, or a similar tool. This pipeline should initiate on code changes, run tests on your laC templates, and automatically deploy infrastructure changes. Manage your laC templates to handle multiple environments such as development, testing and staging, and production. To maintain consistency across environments, use the same templates with different parameters. For Hyperpod, use AWS CloudFormation, AWS CDK, or Terraform to define clusters, VPCs, security groups, EKS node groups, networking policies, and Amazon SageMaker AI resources. For Amazon EKS, describe your Kubernetes deployments, secrets management, and ML workflows in YAML or Helm charts, and then manage those using CI/CD pipelines to automatically provision and update infrastructure. GENOPS04-BP01 Automate generative AI application lifecycle with infrastructure as code (laC) 111 Generative AI Lens AWS Well-Architected Framework For Slurm, automate creation and scaling of compute nodes, tracker scripts, and cluster configuration using the same laC tools. HyperPod Recipes serve as the cornerstone for implementing operational task automation by providing pre-built automation frameworks that reduce the need for manual operational tasks in distributed training environments. These recipes deliver laC templates that automatically provision, configure, and manage complex training workflows across both EKS and Slurm orchestrated clusters, directly addressing the core principle of reducing manual effort and minimizing human error in operational activities.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/generative-ai-lens.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9580725431442261
+        },
+        {
+          "content": "Configure the Secrets Manager\nThe public endpoint URL for your database. The name of the vector index for your database. Configure the Secrets Manager To access your Redis Enterprise Cloud cluster, you must provide your Redis Enterprise Cloud security configuration to Amazon Bedrock through the AWS Secrets Manager. for Redis Cloud\nTo set up a secret your Enterprise configuration\n1.\tEnable TLS to use your database with Amazon Bedrock by following the steps at [Transport Layer](https://docs.redis.com/latest/rc/security/database-security/tls-ssl/)  [Security](https://docs.redis.com/latest/rc/security/database-security/tls-ssl/)  (TLS).\n2. Follow the steps at Create [an AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/create_secret.html)  secret. Set up the following keys with the appropriate values from your Redis Enterprise Cloud configuration in the secret:\t2. Follow the steps at Create [an AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/create_secret.html)  secret. Set up the following keys with the appropriate values from your Redis Enterprise Cloud configuration in the secret:\nusername - The username to access your Redis Enterprise Cloud database. To find your username, look under the Security section of your database in the [Redis](http://app.redislabs.com/)  Console.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9390695095062256
+        },
+        {
+          "content": "Configure the Secrets Manager\nThe public endpoint URL for your database. The name of the vector index for your database. Configure the Secrets Manager To access your Redis Enterprise Cloud cluster, you must provide your Redis Enterprise Cloud security configuration to Amazon Bedrock through the AWS Secrets Manager. for Redis Cloud\nTo set up a secret your Enterprise configuration\n1.\tEnable TLS to use your database with Amazon Bedrock by following the steps at [Transport Layer](https://docs.redis.com/latest/rc/security/database-security/tls-ssl/)  [Security](https://docs.redis.com/latest/rc/security/database-security/tls-ssl/)  (TLS).\nclientCertificate - The public key of the certificate from the Redis Cloud Certificate authority. Download the server certificate from the Redis Admin Console by following the steps at Download certificates.\n3.\tAfter you create the secret, take note of its ARN. Later, when you create your knowledge base, enter",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.938692569732666
+        },
+        {
+          "content": "You can allow access to multiple collections by adding them to the Resources list. { \"Version\": \"2012-10-17\", \"Statement\": [{ \"Effect\": \"Allow\", \"Action\": [ \"aoss: APIAccessAll\" ], \"Resource\": [ \"arn: aws aoss:region:account-id:collection/collection-id\" ] }] } (Optional) Permissions to access your vector database in Pinecone or Redis Enterprise Cloud If you created a vector database in Pinecone or Redis Enterprise Cloud for your knowledge base, attach the following policy to your Amazon Bedrock service role to allow AWS Secrets Manager to authenticate your account to access the database. Replace region and account-id with the region and account ID to which the database belongs. Replace secret-id with the ID of your secret. { \"Version\": \"2012-10-17\", \"Statement\": [{ \"Effect\": \"Allow\", \"Action\": [ \"secretsmanager: GetSecretValue\" ], \"Resource\": [ \"arn:aws:secretsmanager:region:account-id:secret:secret-id ] }] } If your secret is encrypted with a AWS KMS key, attach the following policy to your Amazon Bedrock service role to allow it to decrypt your key. Replace region and account-id with the region and account ID to which the key belongs.",
+          "location": {
+            "s3Location": {
+              "uri": "https://bedrock-rag-genai-kb-areej.s3.amazonaws.com/documents/AmazonBedrock_UserGuide.pdf"
+            },
+            "type": "S3"
+          },
+          "score": 0.9295533895492554
+        }
+      ],
+      "num_chunks": 5
+    }
+  }
+]

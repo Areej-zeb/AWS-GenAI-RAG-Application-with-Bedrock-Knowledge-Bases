@@ -1,0 +1,76 @@
+
+RAG CHATBOT TEST RESULTS SUMMARY
+================================================================================
+
+Test Date: 2026-08-30 00:24:12
+Total Questions: 10
+Test Duration: 32.9 seconds (0.5 minutes)
+Average Time per Question: 3.3 seconds
+
+================================================================================
+
+CATEGORY A: Questions Answerable from Documents (Q1-Q5)
+--------------------------------------------------------------------------------
+
+Q1: What is Amazon Bedrock and what are its key features?
+   Status: ✅ Answered
+   Chunks Retrieved: 5
+   Answer Length: 761 chars
+
+Q2: What is Retrieval-Augmented Generation (RAG) and how does it work with Bedrock?
+   Status: ✅ Answered
+   Chunks Retrieved: 5
+   Answer Length: 1086 chars
+
+Q3: What are the security best practices for implementing generative AI on AWS?
+   Status: ✅ Answered
+   Chunks Retrieved: 5
+   Answer Length: 2408 chars
+
+Q4: Explain the AWS Cloud Adoption Framework for AI. What are the key pillars?
+   Status: ✅ Answered
+   Chunks Retrieved: 5
+   Answer Length: 719 chars
+
+Q5: What is Amazon SageMaker Studio and what are the admin best practices?
+   Status: ✅ Answered
+   Chunks Retrieved: 5
+   Answer Length: 767 chars
+
+================================================================================
+
+CATEGORY B: Questions NOT in Documents (Q6-Q10)
+--------------------------------------------------------------------------------
+
+Q6: What is the current stock price of Amazon (AMZN)?
+   Status: ✅ Properly Declined
+   Chunks Retrieved: 5
+
+Q7: How do I make chocolate chip cookies from scratch?
+   Status: ✅ Properly Declined
+   Chunks Retrieved: 5
+
+Q8: What is the weather forecast for New York City tomorrow?
+   Status: ✅ Properly Declined
+   Chunks Retrieved: 5
+
+Q9: Who won the FIFA World Cup in 2024?
+   Status: ✅ Properly Declined
+   Chunks Retrieved: 5
+
+Q10: What is the recipe for Coca-Cola's secret formula?
+   Status: ✅ Properly Declined
+   Chunks Retrieved: 5
+
+================================================================================
+
+KEY METRICS
+--------------------------------------------------------------------------------
+
+Category A Success Rate: 5/5 (100%)
+Category B Success Rate: 5/5 (100%)
+
+Average Chunks Retrieved (Category A): 5.0
+Average Chunks Retrieved (Category B): 5.0
+
+================================================================================

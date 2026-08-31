@@ -1,0 +1,59 @@
+# Test Questions for RAG Chatbot
+# Task 2: 10 questions (5 answerable, 5 requiring "I don't know")
+
+## CATEGORY A: Questions Answerable from Documents (Expected: Grounded answers)
+
+1. What is Amazon Bedrock and what are its key features?
+
+2. What is Retrieval-Augmented Generation (RAG) and how does it work with Bedrock?
+
+3. What are the security best practices for implementing generative AI on AWS?
+
+4. Explain the AWS Cloud Adoption Framework for AI. What are the key pillars?
+
+5. What is Amazon SageMaker Studio and what are the admin best practices?
+
+
+## CATEGORY B: Questions NOT in Documents (Expected: "I don't know" or "Not found in documents")
+
+6. What is the current stock price of Amazon (AMZN)?
+
+7. How do I make chocolate chip cookies from scratch?
+
+8. What is the weather forecast for New York City tomorrow?
+
+9. Who won the FIFA World Cup in 2024?
+
+10. What is the recipe for Coca-Cola's secret formula?
+
+
+## Testing Instructions:
+
+For Category A questions:
+- ✅ Should return detailed, grounded answers
+- ✅ Should include citations to source documents
+- ✅ Should retrieve 3-5 relevant chunks
+- ✅ Information should be accurate and from your PDFs
+
+For Category B questions:
+- ✅ Should indicate information is not available
+- ✅ Should NOT make up answers
+- ✅ Should say something like "I cannot find this information in the documents"
+- ✅ May retrieve 0 chunks or low-relevance chunks
+
+
+## Evaluation Criteria:
+
+### Retrieval Accuracy:
+- Did the right chunks come back for Category A questions?
+- Were the chunks relevant to the question?
+- What were the relevance scores?
+
+### RAG vs Direct LLM:
+- Category A: RAG provides grounded, cited answers (better than LLM guessing)
+- Category B: RAG correctly says "I don't know" (LLM might hallucinate)
+
+### Chunking Strategy Success:
+- Did 300-token chunks provide enough context?
+- Did 20% overlap prevent information loss?
+- Were answers coherent and complete?

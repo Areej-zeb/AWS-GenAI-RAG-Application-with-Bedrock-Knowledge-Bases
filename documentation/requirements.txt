@@ -1,0 +1,16 @@
+# AWS Bedrock RAG Chatbot - Python Dependencies
+# Project: Week 8 - Cloudelligent AWS GenAI Training
+# Author: Areej
+# Date: August 2026
+
+# Core AWS SDK
+boto3>=1.28.0
+botocore>=1.31.0
+
+# Optional: Better terminal colors (Windows compatibility)
+# colorama>=0.4.6
+
+# Development Dependencies (optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
